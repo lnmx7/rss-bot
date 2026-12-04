@@ -2,7 +2,7 @@
 
 > A bot that follows RSS or Atom feeds from any blog, channel, or news site and automatically posts new items to the channel you choose. Existing items are skipped when a feed is added, and internal or private-network URLs are rejected.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rss-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/rss_bot.zip)
+[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rss-bot) · [⬇️ Download / تحميل](https://github.com/lnmx7/rss-bot/archive/refs/heads/main.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
