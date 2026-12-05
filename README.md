@@ -16,6 +16,13 @@
 5. Install the packages with the {{Install packages command}}, then start the bot with the {{Run command}}
 6. Use `/feed-add` with an https link and a channel, `/feed-list` to view your feeds and `/feed-remove` to delete one
 
+```bash
+# Install packages command
+npm install
+# Run command
+node index.js
+```
+
 ## 🚀 طريقة التشغيل
 1. نزّل المشروع وفك الضغط عنه، ثم ثبّت Node.js 18 أو أحدث
 2. أنشئ بوتاً من Discord Developer Portal وانسخ التوكن و Application ID
